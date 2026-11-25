@@ -1,5 +1,6 @@
 package io.github.NoOne.nMLPlayerStats.commands;
 
+import io.github.NoOne.nMLCommands.CompletionFormatter;
 import io.github.NoOne.nMLPlayerStats.NMLPlayerStats;
 import io.github.NoOne.nMLPlayerStats.statSystem.PlayerStat;
 import io.github.NoOne.nMLPlayerStats.statSystem.StatChangeEvent;
@@ -15,9 +16,8 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.stream.Collectors;
 
-public class SetStatCommand implements CommandExecutor, TabCompleter {
+public class SetStatCommand implements CommandExecutor, TabCompleter, CompletionFormatter {
     private NMLPlayerStats nmlPlayerStats;
 
     public SetStatCommand(NMLPlayerStats nmlPlayerStats) {
@@ -56,8 +56,6 @@ public class SetStatCommand implements CommandExecutor, TabCompleter {
             }
         }};
 
-        return arrayList.stream()
-                .filter(s -> s.startsWith(args[args.length - 1].toLowerCase()))
-                .collect(Collectors.toList());
+        return formatCompletions(arrayList, args);
     }
 }
