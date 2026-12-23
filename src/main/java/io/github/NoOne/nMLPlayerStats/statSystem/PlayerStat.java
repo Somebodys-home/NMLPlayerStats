@@ -111,7 +111,7 @@ public enum PlayerStat {
         return switch (this) {
             case HEALTH -> ItemStat.HEALTH;
             case MAX_HEALTH -> ItemStat.MAX_HEALTH;
-            case MAX_OVERHEALTH -> ItemStat.OVERHEALTH;
+            case MAX_OVERHEALTH -> ItemStat.MAX_OVERHEALTH;
             case PHYSICAL_DAMAGE -> ItemStat.PHYSICAL_DAMAGE;
             case FIRE_DAMAGE -> ItemStat.FIRE_DAMAGE;
             case COLD_DAMAGE -> ItemStat.COLD_DAMAGE;
@@ -140,6 +140,7 @@ public enum PlayerStat {
             case SPEED -> ItemStat.SPEED;
             case CURRENT_ENERGY -> ItemStat.ENERGY;
             case MAX_ENERGY -> ItemStat.MAX_ENERGY;
+            case OVERHEALTH -> ItemStat.OVERHEALTH;
             default -> null;
         };
     }

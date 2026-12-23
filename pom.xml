@@ -99,7 +99,7 @@
         <dependency>
             <groupId>com.github.Somebodys-home</groupId>
             <artifactId>NMLItems</artifactId>
-            <version>a7c7d938db</version>
+            <version>9e54e53f32</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
