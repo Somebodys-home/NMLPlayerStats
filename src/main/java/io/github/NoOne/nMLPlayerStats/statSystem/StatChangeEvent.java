@@ -51,4 +51,8 @@ public class StatChangeEvent extends Event implements Cancellable {
     public void setCancelled(boolean cancelled) {
         this.cancelled = cancelled;
     }
+
+    public void setChange(double change) {
+        this.change = change;
+    }
 }

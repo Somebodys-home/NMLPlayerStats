@@ -18,7 +18,7 @@ public class StatsListener implements Listener {
         statConfigManager = nmlPlayerStats.getStatConfigManager();
     }
 
-    @EventHandler (priority = EventPriority.HIGHEST)
+    @EventHandler (priority = EventPriority.MONITOR)
     public void statChange(StatChangeEvent event) {
         Player player = event.getPlayer();
         double change = event.getChange();
