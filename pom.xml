@@ -94,12 +94,12 @@
         <dependency>
             <groupId>com.github.Somebodys-home</groupId>
             <artifactId>NMLConfig</artifactId>
-            <version>4460f2fe0e</version>
+            <version>eec34b3a04</version>
         </dependency>
         <dependency>
             <groupId>com.github.Somebodys-home</groupId>
             <artifactId>NMLItems</artifactId>
-            <version>24303c2175</version>
+            <version>a7c7d938db</version>
             <scope>provided</scope>
         </dependency>
         <dependency>

@@ -138,6 +138,8 @@ public enum PlayerStat {
             case HARVEST -> ItemStat.HARVEST;
             case ACRE -> ItemStat.ACRE;
             case SPEED -> ItemStat.SPEED;
+            case CURRENT_ENERGY -> ItemStat.ENERGY;
+            case MAX_ENERGY -> ItemStat.MAX_ENERGY;
             default -> null;
         };
     }

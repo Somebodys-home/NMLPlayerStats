@@ -16,9 +16,7 @@ public final class NMLPlayerStats extends JavaPlugin {
     @Override
     public void onEnable() {
         instance = this;
-
         profileConfig = new ConfigTemplate(this, "stats");
-        profileConfig.loadConfig();
 
         statConfigManager = new StatConfigManager(this);
         statConfigManager.loadStatsFromConfig();

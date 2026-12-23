@@ -6,24 +6,24 @@ cf942050-e942-4990-a113-e3df70b289be:
     dexterity: 1
     intelligence: 1
     charisma: 1
-    health: -365.9203674942255
+    health: -1316.5041418075562
     maxHealth: 20.0
     overhealth: 0.0
     maxOverhealth: 0.0
-    currentEnergy: 999.0
-    maxEnergy: 999.0
+    currentEnergy: 100.0
+    maxEnergy: 100.0
     elementalDamage: 0
     physicalDamage: 2
-    fireDamage: 0
-    coldDamage: 1
+    fireDamage: 1
+    coldDamage: 0
     earthDamage: 0
     lightningDamage: 0
     airDamage: 0
     radiantDamage: 0
     necroticDamage: 0
     pureDamage: 0
-    critChance: 100
-    critDamage: 150
+    critChance: 14
+    critDamage: 160
     evasion: 0
     defense: 0
     guard: 0
@@ -38,4 +38,4 @@ cf942050-e942-4990-a113-e3df70b289be:
     yield: 0
     harvest: 0
     acre: 10
-    speed: 102
+    speed: 100
