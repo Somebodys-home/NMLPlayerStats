@@ -2,9 +2,7 @@ package io.github.NoOne.nMLPlayerStats;
 
 import io.github.NoOne.nMLConfig.ConfigManager;
 import io.github.NoOne.nMLPlayerStats.statSystem.PlayerStat;
-import io.github.NoOne.nMLPlayerStats.statSystem.ResetStatsEvent;
 import io.github.NoOne.nMLPlayerStats.statSystem.Stats;
-import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 
 import java.util.HashMap;
@@ -20,7 +18,6 @@ public class StatConfigManager extends ConfigManager {
 
     public void saveNewbieStats(Player player) {
         statMap.put(player.getUniqueId(), Stats.generateNewbieStats());
-        Bukkit.getPluginManager().callEvent(new ResetStatsEvent(player));
     }
 
     public Stats getStats(UUID uuid) {
@@ -38,7 +35,6 @@ public class StatConfigManager extends ConfigManager {
             int intelligence = config.getInt(id + ".stats." + PlayerStat.INTELLIGENCE);
             int charisma = config.getInt(id + ".stats." + PlayerStat.CHARISMA);
 
-            double health = config.getDouble(id + ".stats." + PlayerStat.HEALTH);
             double maxHealth = config.getDouble(id + ".stats." + PlayerStat.MAX_HEALTH);
             double currentEnergy = config.getDouble(id + ".stats." + PlayerStat.CURRENT_ENERGY);
             double maxEnergy = config.getDouble(id + ".stats." + PlayerStat.MAX_ENERGY);
@@ -78,7 +74,7 @@ public class StatConfigManager extends ConfigManager {
 
             Stats stats = new Stats(
                     attributePoints, constitution, strength, dexterity, intelligence, charisma,
-                    health, maxHealth, overhealth, maxOverhealth, currentEnergy, maxEnergy,
+                    maxHealth, overhealth, maxOverhealth, currentEnergy, maxEnergy,
                     elementalDamage, physicalDamage, fireDamage, coldDamage, earthDamage, lightningDamage, airDamage, radiantDamage, necroticDamage, pureDamage,
                     critChance, critDamage,
                     evasion, defense, guard, physicalResist, fireResist, coldResist, earthResist, lightningResist, airResist, radiantResist, necroticResist,

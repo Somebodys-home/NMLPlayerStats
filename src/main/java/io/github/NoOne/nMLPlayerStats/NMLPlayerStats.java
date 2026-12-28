@@ -23,7 +23,7 @@ public final class NMLPlayerStats extends JavaPlugin {
 
         PlayerActionBar.startActionBarsTask();
 
-        getCommand("resetStats").setExecutor(new ResetStatsCommand());
+        getCommand("resetStats").setExecutor(new ResetStatsCommand(this));
         getCommand("stats").setExecutor(new StatsCommand(this));
         getCommand("setStat").setExecutor(new SetStatCommand(this));
         getServer().getPluginManager().registerEvents(new StatsListener(this), this);

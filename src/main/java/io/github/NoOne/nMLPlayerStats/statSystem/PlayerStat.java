@@ -15,7 +15,7 @@ public enum PlayerStat {
     CHARISMA,
 
     // action bar stats
-    HEALTH,
+    HEALTH, // this is the only stat that isn't actually saved internally per player, as mc alr does that
     MAX_HEALTH,
     OVERHEALTH,
     MAX_OVERHEALTH,

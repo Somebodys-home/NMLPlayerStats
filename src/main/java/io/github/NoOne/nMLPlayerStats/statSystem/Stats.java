@@ -8,7 +8,7 @@ public class Stats {
     private LinkedHashMap<PlayerStat, Double> playerStats;
 
     public Stats(int attributePoints, int constitution, int strength, int dexterity, int intelligence, int charisma,
-                 double health, double maxHealth, double overhealth, double maxOverhealth, double currentEnergy, double maxEnergy,
+                 double maxHealth, double overhealth, double maxOverhealth, double currentEnergy, double maxEnergy,
                  int elementalDamage, int physicalDamage, int fireDamage, int coldDamage, int earthDamage, int lightningDamage, int airDamage, int radiantDamage,
                  int necroticDamage, int pureDamage,
                  double critChance, int critDamage,
@@ -25,7 +25,6 @@ public class Stats {
             put(INTELLIGENCE, (double) intelligence);
             put(CHARISMA, (double) charisma);
 
-            put(HEALTH, health);
             put(MAX_HEALTH, maxHealth);
             put(OVERHEALTH, overhealth);
             put(MAX_OVERHEALTH, maxOverhealth);
@@ -72,7 +71,7 @@ public class Stats {
 
     public static Stats generateNewbieStats() {
         return new Stats(0, 1, 1, 1, 1, 1,
-                20, 20, 0, 0, 100, 100,
+                20, 0, 0, 100, 100,
                 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
                 10, 150,
                 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -83,7 +82,7 @@ public class Stats {
     public void addToStat(PlayerStat playerStat, double amount) {
         switch (playerStat) {
             case CURRENT_ENERGY -> playerStats.put(playerStat, Math.min(playerStats.get(MAX_ENERGY), playerStats.get(playerStat) + amount));
-            case HEALTH -> playerStats.put(playerStat, Math.min(playerStats.get(MAX_HEALTH), playerStats.get(playerStat) + amount));
+            case HEALTH -> {}
             default -> playerStats.put(playerStat, playerStats.get(playerStat) + amount);
         }
     }
@@ -97,6 +96,7 @@ public class Stats {
     public void removeFromStat(PlayerStat playerStat, double amount) {
         switch (playerStat) {
             case CURRENT_ENERGY -> playerStats.put(playerStat, Math.max(0, playerStats.get(playerStat) - amount));
+            case HEALTH -> {}
             default -> playerStats.put(playerStat, playerStats.get(playerStat) - amount);
         }
     }

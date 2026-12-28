@@ -16,5 +16,4 @@ io\github\NoOne\nMLPlayerStats\commands\SetStatCommand.class
 io\github\NoOne\nMLPlayerStats\StatConfigManager.class
 io\github\NoOne\nMLPlayerStats\NMLPlayerStats.class
 io\github\NoOne\nMLPlayerStats\statSystem\Stats$3.class
-io\github\NoOne\nMLPlayerStats\statSystem\ResetStatsEvent.class
 io\github\NoOne\nMLPlayerStats\statSystem\StatChangeEvent.class
