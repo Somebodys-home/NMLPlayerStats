@@ -1,6 +1,5 @@
 package io.github.NoOne.nMLPlayerStats;
 
-import io.github.NoOne.menuSystem.MenuListener;
 import io.github.NoOne.nMLConfig.ConfigTemplate;
 import io.github.NoOne.nMLPlayerStats.commands.ResetStatsCommand;
 import io.github.NoOne.nMLPlayerStats.commands.SetStatCommand;
@@ -27,7 +26,6 @@ public final class NMLPlayerStats extends JavaPlugin {
         getCommand("stats").setExecutor(new StatsCommand(this));
         getCommand("setStat").setExecutor(new SetStatCommand(this));
         getServer().getPluginManager().registerEvents(new StatsListener(this), this);
-        getServer().getPluginManager().registerEvents(new MenuListener(), this);
     }
 
     @Override

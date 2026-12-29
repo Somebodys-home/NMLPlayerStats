@@ -101,19 +101,20 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>MenuSystem</artifactId>
-            <version>2874d1bb00</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlcommands</artifactId>
+            <version>1.0-SNAPSHOT</version>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLCommands</artifactId>
-            <version>74bba7815b</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlconfig</artifactId>
+            <version>1.0-SNAPSHOT</version>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLConfig</artifactId>
-            <version>eec34b3a04</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlmenus</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>io.github.NoOne</groupId>
@@ -122,9 +123,9 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLDamages</artifactId>
-            <version>36032b87c7</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmldamages</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

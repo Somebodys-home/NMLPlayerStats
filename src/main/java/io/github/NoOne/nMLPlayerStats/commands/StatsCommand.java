@@ -1,6 +1,5 @@
 package io.github.NoOne.nMLPlayerStats.commands;
 
-import io.github.NoOne.menuSystem.MenuSystem;
 import io.github.NoOne.nMLPlayerStats.NMLPlayerStats;
 import io.github.NoOne.nMLPlayerStats.statSystem.StatsMenu;
 import org.bukkit.command.Command;

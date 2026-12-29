@@ -1,8 +1,8 @@
 package io.github.NoOne.nMLPlayerStats.statSystem;
 
-import io.github.NoOne.menuSystem.Menu;
 import io.github.NoOne.nMLItems.ItemCreator;
 import io.github.NoOne.nMLItems.enums.ItemStat;
+import io.github.NoOne.nMLMenus.Menu;
 import io.github.NoOne.nMLPlayerStats.NMLPlayerStats;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
